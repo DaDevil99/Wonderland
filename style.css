@@ -872,88 +872,154 @@ text-decoration: underline;
 }
 
 
-
-:root {
-    --design-width: 1920px;
-    --design-height: 1200px;
-}
-
-
 /* =========================================================
-   VISUAL PAGES USE A FIXED DESIGN CANVAS
+   SMALL SCREEN SUPPORT
+   Original 1920x1200 layout remains unchanged
    ========================================================= */
 
-.welcome,
-.birthday-page,
-.wonderland-page,
-.wonderland-page-2,
-.wonderland-page-3,
-.wonderland-page-4,
-.wonderland-page-5,
-.finalpage {
+@media screen and (max-width: 1600px) {
 
-    width: var(--design-width);
-    height: var(--design-height);
+    .stanza {
+        font-size: 28px;
+    }
 
-    min-width: var(--design-width);
-    min-height: var(--design-height);
+    .cheshire-poem {
+        font-size: 26px;
+    }
 
-    max-width: none;
-    max-height: none;
+    .rabbit-poem {
+        font-size: 25px;
+    }
 
-    transform-origin: center center;
+    .analog-clock {
+        width: 130px;
+        height: 130px;
+        border-width: 7px;
+    }
 
+    .hour-hand {
+        height: 38px;
+        width: 6px;
+    }
+
+    .minute-hand {
+        height: 50px;
+        width: 4px;
+    }
+
+    .clock-center {
+        width: 12px;
+        height: 12px;
+    }
+
+    .wonderland-photo,
+    .wonderland-photo2 {
+        width: 240px;
+    }
+
+    .wonderland-photo {
+        right: 50px;
+    }
+
+    .wonderland-photo2 {
+        left: 50px;
+    }
 }
 
 
-/* =========================================================
-   KEEP THE BODY AS THE VIEWPORT
-   ========================================================= */
+@media screen and (max-width: 1400px) {
 
-body {
-    width: 100vw;
-    height: 100vh;
+    .stanza {
+        font-size: 25px;
+        width: 65%;
+    }
 
-    min-width: 0;
-    min-height: 0;
+    .cheshire-poem {
+        font-size: 23px;
+        width: 65%;
+    }
 
-    overflow: hidden;
+    .rabbit-poem {
+        font-size: 23px;
+        max-width: 850px;
+    }
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    .rabbit-question {
+        margin-top: 100px;
+    }
+
+    .analog-clock {
+        width: 110px;
+        height: 110px;
+        border-width: 6px;
+    }
+
+    .wonderland-photo,
+    .wonderland-photo2 {
+        width: 200px;
+    }
+
+    .wonderland-photo {
+        right: 30px;
+    }
+
+    .wonderland-photo2 {
+        left: 30px;
+    }
+
+    .caterpillar-question {
+        right: 30px;
+        transform: scale(0.85);
+        transform-origin: top right;
+    }
 }
 
 
-/* =========================================================
-   WELCOME PAGE
-   ========================================================= */
+@media screen and (max-width: 1200px) {
 
-.welcome {
-    position: relative;
+    .stanza {
+        font-size: 22px;
+        width: 60%;
+    }
 
-    flex-shrink: 0;
+    .cheshire-poem {
+        font-size: 21px;
+        width: 60%;
+    }
 
-    overflow: hidden;
+    .rabbit-poem {
+        font-size: 21px;
+        max-width: 750px;
+    }
+
+    .rabbit-question h2 {
+        font-size: 22px;
+    }
+
+    .rabbit-question button {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+
+    .wonderland-photo,
+    .wonderland-photo2 {
+        width: 170px;
+    }
+
+    .wonderland-photo {
+        right: 20px;
+    }
+
+    .wonderland-photo2 {
+        left: 20px;
+    }
+
+    .caterpillar-question {
+        right: 20px;
+        transform: scale(0.7);
+    }
+
+    .janaab {
+        right: 50px;
+    }
 }
-
-
-/* =========================================================
-   VISUAL WONDERLAND PAGES
-   ========================================================= */
-
-.birthday-page,
-.wonderland-page,
-.wonderland-page-2,
-.wonderland-page-3,
-.wonderland-page-4,
-.wonderland-page-5,
-.finalpage {
-
-    position: relative;
-
-    flex-shrink: 0;
-
-    overflow: hidden;
-}
-
