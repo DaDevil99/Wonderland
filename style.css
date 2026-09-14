@@ -802,6 +802,7 @@ text-decoration: underline;
 }
 
 
+
 #secret-page-13 {
     position: fixed;
     inset: 0;
@@ -869,3 +870,90 @@ text-decoration: underline;
 
     text-align: left;
 }
+
+
+
+:root {
+    --design-width: 1920px;
+    --design-height: 1200px;
+}
+
+
+/* =========================================================
+   VISUAL PAGES USE A FIXED DESIGN CANVAS
+   ========================================================= */
+
+.welcome,
+.birthday-page,
+.wonderland-page,
+.wonderland-page-2,
+.wonderland-page-3,
+.wonderland-page-4,
+.wonderland-page-5,
+.finalpage {
+
+    width: var(--design-width);
+    height: var(--design-height);
+
+    min-width: var(--design-width);
+    min-height: var(--design-height);
+
+    max-width: none;
+    max-height: none;
+
+    transform-origin: center center;
+
+}
+
+
+/* =========================================================
+   KEEP THE BODY AS THE VIEWPORT
+   ========================================================= */
+
+body {
+    width: 100vw;
+    height: 100vh;
+
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =========================================================
+   WELCOME PAGE
+   ========================================================= */
+
+.welcome {
+    position: relative;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   VISUAL WONDERLAND PAGES
+   ========================================================= */
+
+.birthday-page,
+.wonderland-page,
+.wonderland-page-2,
+.wonderland-page-3,
+.wonderland-page-4,
+.wonderland-page-5,
+.finalpage {
+
+    position: relative;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+}
+

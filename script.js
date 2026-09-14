@@ -216,3 +216,35 @@ function goToEND() {
     end.style.display = "block";
 
 }
+
+/* RESPONSIVE 1920x1200 SCALING */
+
+const designWidth = 1920;
+const designHeight = 1200;
+
+const scalablePages = [
+    welcomePage,
+    birthdayPage,
+    wonderlandPage,
+    wonderlandPage2,
+    wonderlandPage3,
+    wonderlandPage4,
+    wonderlandPage5,
+    finalpage
+];
+
+function resizeWebsite() {
+
+    const scaleX = window.innerWidth / designWidth;
+    const scaleY = window.innerHeight / designHeight;
+
+    const scale = Math.min(scaleX, scaleY);
+
+    scalablePages.forEach(page => {
+        page.style.transform = `scale(${scale})`;
+    });
+}
+
+resizeWebsite();
+
+window.addEventListener("resize", resizeWebsite);
